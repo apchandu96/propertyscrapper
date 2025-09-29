@@ -1,0 +1,65 @@
+# --- Build outputs ---
+bin/
+obj/
+out/
+[Bb]uild/
+artifacts/
+publish/
+
+# compiled artifacts (don’t commit published binaries)
+*.exe
+*.dll
+*.pdb
+
+# --- IDE junk ---
+.vs/
+.vscode/
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.csproj.user
+
+# --- NuGet ---
+*.nupkg
+*.snupkg
+packages/
+.nuget/packages/
+
+# --- Logs / temp ---
+logs/
+*.log
+[Tt]est[Rr]esult*/
+TestResults/
+*.tmp
+*.temp
+
+# --- Code coverage ---
+coverage*/
+*.coverage
+*.coveragexml
+
+# --- Local config/secrets (keep appsettings.json, ignore local overrides) ---
+appsettings.local.json
+appsettings.*.local.json
+secrets.json
+*.Secret.json
+*.Secrets.json
+
+# --- ReSharper / Rider ---
+_ReSharper*/
+*.[Rr]e[Ss]harper
+*.DotSettings.user
+
+# --- OS noise ---
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Project-specific: scraper outputs ---
+output/
+output/**
+
+# --- Misc artifacts you might generate (exports, zips, etc) ---
+*.zip
